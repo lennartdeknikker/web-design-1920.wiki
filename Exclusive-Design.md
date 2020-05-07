@@ -38,6 +38,7 @@ Ook wanneer het makkelijker is om je in de gebruiker te verplaatsen, is het natu
 Door dit laatste principe in acht te nemen, wordt het mogelijk niet alleen iets te ontwerpen wat voor deze mensen werkt, maar ook iets toe te voegen waardoor de oplossing voor hen bijzonder en persoonlijk wordt. Daarnaast daagt dit uit om buiten de lijntjes te denken en kan dit leiden tot leuke nieuwe ideeën en projecten.
 
 #### Toepassing
-
+Als nonsense toevoeging heb ik toegevoegd dat wanneer je de s-toets indrukt, je cursor verandert in een beitel en alle cellen stukken steen worden die je weg kunt hakken. Roger is beeldhouwer, dus dat leek mij een grappige toevoeging die speciaal voor hem leuk is.
 
 #### Wat kan ik in de toekomst beter doen?
+Het hoeft helemaal niet ingewikkeld te zijn om een kleine toevoeging te maken die maakt dat je gebruikers zich speciaal voelen. Een dergelijke toevoeging kan nonsense lijken, maar wanneer het je gebruikers aan het lachen maakt en zij meer plezier aan je applicatie beleven is dat toch bijzonder functioneel.
