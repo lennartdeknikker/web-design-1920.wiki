@@ -23,10 +23,21 @@ Normaal gesproken houd je je bij je ontwerp aan conventies, zodat gebruikers int
 In dit ontwerp ben ik veel bezig geweest om gelijke elementen op gelijke plaatsen terug te laten keren. Voor de plaatsing van die elementen ben ik van bepaalde conventies afgeweken, door bijvoorbeeld een grote terugknop te plaatsen die op een vaste positie blijft. Tegelijkertijd heb ik de terug-knop wel naar conventies links bovenin geplaatst en een pijl gebruikt om de functie middels een symbool aan te duiden. Sommige conventies kunnen op dergelijke wijze Roger bijvoorbeeld helpen om elementen terug te vinden en de webpagina te laten reageren zoals hij verwacht. Dat is voor hem door zijn beperkte zicht erg prettig. Tegen conventies in heb ik bijvoorbeeld wel veel elementen weggelaten. In Rogers geval kost het namelijk meer tijd om elk element te herkennen en te duiden. Als er dan elementen altijd zichtbaar zijn die hij als gebruiker lang niet altijd nodig heeft, kan dat hem hinderen.
 
 #### Wat kan ik in de toekomst beter doen?
-Ook voor reguliere gebruikers van web applicaties kan het prettig zijn een schone interface te hebben en elementen op gelijke plaatsen terug te laten keren. 
+Ook voor reguliere gebruikers van web applicaties kan het prettig zijn een schone interface te hebben en elementen op gelijke plaatsen terug te laten keren. In toekomstige ontwerpen ga ik proberen conventies minder als de enige optie te beschouwen en na te denken over mogelijke onconventionele verbeteringen. Juist door van conventies af te wijken kun je gebruikers boeien of aanzetten tot nadenken.
 
 ### Prioritise identity
 In zijn uitleg van dit principe zegt van Gemert dat het erg vruchtbaar kan zijn om samen te werken met de mensen voor wie je een ontwerp maakt. Als eindgebruiker voor dit project weten zij natuurlijk het best waar voor hen verbetering mogelijk is.
 
+#### Toepassing
+Het was erg prettig om samen te werken met een testpersoon die gefascineerd raakt door de oplossingen die hij voorbij ziet komen. Wanneer je je testpersoon voor een bepaalde feature of bepaalde oplossing enthousiast ziet worden, motiveert dat enorm om dergelijke features verder uit te werken. Normaal gesproken maak ik snel de vergissing dat ik zelf wel kan zien waar verbetering mogelijk is. Wanneer je ontwerpt voor iemand in een totaal andere situatie dan waar je zelf bekend mee bent, moet je wel meer naar die andere persoon luisteren en werd mij meteen duidelijk hoe waardevol dat kan zijn.
+
+#### Wat kan ik in de toekomst beter doen?
+Ook wanneer het makkelijker is om je in de gebruiker te verplaatsen, is het natuurlijk waardevol om met gebruikers samen te werken en naar hen te luisteren. Dat zou ik meer in mijn ontwerpprocessen kunnen toepassen.
+
 ### add nonsense
 Door dit laatste principe in acht te nemen, wordt het mogelijk niet alleen iets te ontwerpen wat voor deze mensen werkt, maar ook iets toe te voegen waardoor de oplossing voor hen bijzonder en persoonlijk wordt. Daarnaast daagt dit uit om buiten de lijntjes te denken en kan dit leiden tot leuke nieuwe ideeën en projecten.
+
+#### Toepassing
+
+
+#### Wat kan ik in de toekomst beter doen?
