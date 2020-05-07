@@ -9,6 +9,8 @@ In eerste instantie had ik aan de input geen beperkingen opgelegd. Het prototype
 
 ![Selectievenster](https://github.com/lennartdeknikker/web-design-1920/blob/master/wiki-assets/screenshots/upload-screen.png)
 
+Na de eerste test heb ik uitgezocht of ik de input beperkingen kon opleggen om zo min mogelijk ruimte voor fouten te laten bestaan. Zodoende ontdekte ik dat je aan het input element extensies mee kan geven. Wanneer het selectievenster dan opent, zijn voor de gebruiker alleen excel bestanden en mappen zichtbaar en is het onmogelijk een bestand van een verkeerd formaat in te laden. Daarvoor had ik dat in de browser afgehandeld. Wanneer een verkeerd bestand werd ingeladen, werd daar een melding van gegeven en moest de gebruiker het opnieuw proberen. 
+
 # Laatst geopend
 Om het toch wat makkelijker te maken voor Roger heb ik in de volgende iteratie toegevoegd dat het laatst opende bestand wordt opgeslagen in de `localstorage` van de browser. Zo hoeft Roger niet elke keer een zelfde bestand te zoeken in het kleine dialoogvenster.
 
