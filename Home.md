@@ -18,9 +18,9 @@ In deze documentatie is te lezen hoe dit project is verlopen, voor wie de applic
 * [Aanvullende tests na feedback][Sessie 3]
 
 ### Iteraties
-* [Iteratie 1: Uploaden van bestanden][Iteratie 1]
-* [Iteratie 2: Weergave van tabellen][Iteratie 2]
-* [Iteratie 3: Aangepaste interactie][Iteratie 3]
+* [Uploaden van bestanden][Iteratie 1]
+* [Weergave van tabellen][Iteratie 2]
+* [interactie][Iteratie 3]
 
 ## Bevindingen en reflectie op leerdoelen
 * [Over exclusive Design][Exclusive Design]
