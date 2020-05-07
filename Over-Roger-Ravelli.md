@@ -1,5 +1,3 @@
-# Over Roger Ravelli
-
 Onze testpersoon heeft last van Macula Degeneratie(MD). Om onze ontwerpen volledig naar zijn wensen te kunnen maken, zijn we begonnen met een interview waarbij wij hem vragen hebben gesteld over zijn persoonlijke situatie, zijn oog-aandoening en de ongemakken die hij daarvan ondervindt met betrekking tot het bekijken van grafieken en tabellen. Zodoende hoopten wij tot passende oplossingen te kunnen komen.
 
 ## Profielschets
